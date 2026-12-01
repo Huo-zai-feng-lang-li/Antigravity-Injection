@@ -2,6 +2,8 @@
 
 > 完整版本历史。详情页（README）保持精简，本文件单列于扩展的 Changelog 标签页。
 
+v9.9.536-hotfix1 · fix(catalog): 补默认模型 + 缺名 + 空推荐组，修复打开 IDE 显示「No Model Selected」
+
 v9.9.536 · fix(catalog): fetchAvailableModels 补回 gemini-2.5-pro 外壳，修复旧 LS 占位符校验失败导致模型不回复
 
 v9.9.532 · refactor(compat): 测试隔离 AG_SELECTED_FILE + 导出查表函数 + 补齐档位单测
